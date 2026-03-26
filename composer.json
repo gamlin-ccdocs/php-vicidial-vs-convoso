@@ -1,0 +1,30 @@
+{
+    "name": "vicistack/vicidial-vs-convoso",
+    "description": "VICIdial vs Convoso: The Honest Comparison Convoso Doesn't Want You to Read",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "convoso"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-vs-convoso/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialVsConvoso\\": "src/"
+        }
+    }
+}
